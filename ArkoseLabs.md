@@ -1,4 +1,4 @@
-发送`GPT-4/GPT-3.5/创建API-Key`对话需要`Arkose Token`作为参数发送
+发送`GPT-4/创建API-Key`对话需要`Arkose Token`作为参数发送
 
 1) 使用HAR
 
