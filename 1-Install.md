@@ -15,7 +15,7 @@
 
 - #### Ubuntu(Other Linux)
 
-Making [Releases](https://github.com/gngpp/ninja/releases/latest) has a precompiled deb package, binaries, in Ubuntu, for example:
+Making [Releases](https://github.com/gngpp/ninja/releases/latest) has a precompiled binaries, in Ubuntu, for example:
 
 ```shell
 wget https://github.com/gngpp/ninja/releases/download/v0.9.28/ninja-0.9.31-x86_64-unknown-linux-musl.tar.gz
