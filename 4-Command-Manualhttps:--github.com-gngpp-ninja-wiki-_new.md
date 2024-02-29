@@ -69,22 +69,18 @@ Options:
           Login/Arkose/HAR Authentication Key [env: AUTH_KEY=]
   -P, --preauth-endpoint <PREAUTH_ENDPOINT>
           PreAuth cookie endpoint by Login [env: PREAUTH_ENDPOINT=]
+      --ws-endpoint <WS_ENDPOINT>
+          WebSocket proxy endpoint, e.g. ws://127.0.0.1:7999 [env: ENDPOINT=]
       --enable-webui
           Enable WebUI [env: ENABLE_WEBUI=]
   -F, --enable-file-proxy
-          Enable file endpoint proxy [env: ENABLE_FILE_PROXY=]
+          Enable file proxy [env: ENABLE_FILE_PROXY=]
   -G, --enable-arkose-proxy
           Enable arkose token endpoint proxy [env: ENABLE_ARKOSE_PROXY=]
   -W, --visitor-email-whitelist <VISITOR_EMAIL_WHITELIST>
           Visitor email whitelist [env: VISITOR_EMAIL_WHITELIST=]
       --arkose-endpoint <ARKOSE_ENDPOINT>
-          Arkose endpoint, e.g. https://client-api.arkoselabs.com
-  -E, --arkose-gpt3-experiment
-          Enable Arkose GPT-3.5 experiment
-  -S, --arkose-gpt3-experiment-solver
-          Enable Arkose GPT-3.5 experiment solver
-      --arkose-har-dir <ARKOSE_HAR_DIR>
-          About the browser HAR directory path requested by ArkoseLabs
+          Arkose endpoint e.g. https://client-api.arkoselabs.com
   -s, --arkose-solver <ARKOSE_SOLVER>
           About ArkoseLabs solver platform [default: fcsrv]
   -k, --arkose-solver-key <ARKOSE_SOLVER_KEY>
