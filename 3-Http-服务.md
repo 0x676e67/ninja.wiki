@@ -12,10 +12,6 @@
 - Platform-API
   - `/dashboard/*`
   
-- ChatGPT-To-API
-  - `/v1/chat/completions`
-  > 关于`ChatGPT`转`API`使用方法，`AceessToken`当`API Key`使用
-
 - Files-API
   - `/files/*`
   > 图片和文件上下传API代理，`/backend-api/files`接口返回的API已经转为`/files/*`
@@ -46,7 +42,6 @@
 - ChatGPT WebUI
 - 公开`ChatGPT-API`/`OpenAI-API`代理
 - `API`前缀与官方一致
-- `ChatGPT` 转 `API`
 - 可接入第三方客户端
 - 可接入IP代理池，提高并发
 - 支持获取RefreshToken
@@ -60,10 +55,11 @@
 - `--bind`，环境变量 `BIND`， 服务监听地址: 默认0.0.0.0:7999，
 - `--tls-cert`，环境变量 `TLS_CERT`，TLS证书公钥，支持格式: EC/PKCS8/RSA
 - `--tls-key`，环境变量 `TLS_KEY`，TLS证书私钥
-- `--enable-webui`, 默认关闭自带的WebUI，使用此参数开启，必须设置`--arkose-endpoint`，如果你的出口访问域名是`example.com`，那么你需要设置`--arkose-endpoint https://example.com`
+- `--enable-webui`, 默认关闭自带的WebUI，使用此参数开启，必须设置`--arkose-endpoint`，设置为你的域名/主机，例如: http://127.0.0.1:7999
 - `--enable-file-proxy`，环境变量`ENABLE_FILE_PROXY`，开启文件上下传API代理
 - `--enable-arkose-proxy`，开启获取`Arkose Token`端点
 - `--enable-direct`，开启直连，将绑定`interface`出口的IP的加入代理池
+- `--ws-endpoint`，配置代理WebSocket的端点，设置为你的域名/主机，例如: ws://127.0.0.1:7999
 - `--proxies`，代理，支持代理池，多个代理使用`,`隔开，格式: protocol://user:pass@ip:port
 - `--no-keepalive` 关闭Http Client Tcp保活
 - `--fastest-dns` 使用内置最快DNS组
@@ -72,11 +68,8 @@
 - `--cf-site-key`，Cloudflare turnstile captcha site key
 - `--cf-secret-key`，Cloudflare turnstile captcha secret key
 - `--arkose-endpoint`，ArkoseLabs endpoint，例如: <https://client-api.arkoselabs.com>
-- `--arkose-har-dir`，ArkoseLabs HAR特征文件目录路径，例如: `~/har`，不指定路径则使用默认路径`~/.ninja`
 - `--arkose-solver`，ArkoseLabs solver platform，例如: yescaptcha
 - `--arkose-solver-key`，ArkoseLabs solver client key
-- `--arkose-gpt3-experiment`，开启GPT-3.5 ArkoseLabs实验
-- `--arkose-gpt3-experiment-solver`，开启GPT-3.5 ArkoseLabs实验，需要上传HAR特征文件，并且会校验ArkoseToken正确性
 - `--impersonate-uas`，可选随机模拟UA，多个使用`,`隔开，详细请看命令手册
 - `--auth-key`，`登录`/`HAR Manager`/`Arkose`的`API`认证`Key`，使用`Authorization Bearer`格式发送
 - `--preauth-endpoint`, 启用`Apple`平台`ChatGPT App`登录的`preauth_cookie`端点
