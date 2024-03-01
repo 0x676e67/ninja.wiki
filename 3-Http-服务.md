@@ -56,7 +56,7 @@
 - `--tls-cert`，环境变量 `TLS_CERT`，TLS证书公钥，支持格式: EC/PKCS8/RSA
 - `--tls-key`，环境变量 `TLS_KEY`，TLS证书私钥
 - `--enable-webui`, 默认关闭自带的WebUI，使用此参数开启，必须设置`--arkose-endpoint`，设置为你的域名/主机，例如: http://127.0.0.1:7999
-- `--enable-file-proxy`，环境变量`ENABLE_FILE_PROXY`，开启文件上下传API代理
+- `--enable-file-proxy`，开启文件上下传API代理
 - `--enable-arkose-proxy`，开启获取`Arkose Token`端点
 - `--enable-direct`，开启直连，将绑定`interface`出口的IP的加入代理池
 - `--ws-endpoint`，配置代理WebSocket的端点，设置为你的域名/主机，例如: ws://127.0.0.1:7999
